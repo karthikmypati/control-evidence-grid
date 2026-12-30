@@ -1,0 +1,28 @@
+{
+  "need": {
+    "C1": [
+      "policy",
+      "test"
+    ],
+    "C2": [
+      "test"
+    ]
+  },
+  "records": [
+    [
+      "C1",
+      "policy",
+      true
+    ],
+    [
+      "C1",
+      "test",
+      false
+    ],
+    [
+      "C2",
+      "test",
+      true
+    ]
+  ]
+}
